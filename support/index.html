@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Support &mdash; MagicReader</title>
+<meta name="description" content="Get help with MagicReader. Contact, FAQs, and troubleshooting tips." />
+<style>
+:root {
+  --fg: #1c1c1e;
+  --muted: #6e6e73;
+  --bg: #ffffff;
+  --accent: #5e6ad2;
+  --rule: #e5e5ea;
+  --card: #f5f5f7;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #f2f2f7; --muted: #98989d; --bg: #1c1c1e; --accent: #8c93e8; --rule: #38383a; --card: #2c2c2e; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 17px; line-height: 1.65;
+  color: var(--fg); background: var(--bg);
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 96px; }
+.nav { font-size: 14px; color: var(--muted); margin-bottom: 32px; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover { color: var(--accent); }
+h1 { font-size: 36px; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.02em; }
+.intro { font-size: 19px; color: var(--muted); margin: 0 0 32px; }
+h2 { font-size: 22px; font-weight: 600; margin: 40px 0 12px; letter-spacing: -0.01em; }
+h3 { font-size: 17px; font-weight: 600; margin: 24px 0 8px; }
+p { margin: 0 0 16px; }
+ul { padding-left: 22px; margin: 0 0 16px; }
+li { margin-bottom: 8px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.contact-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px 0;
+}
+.contact-card h2 { margin-top: 0; }
+.contact-card p { margin-bottom: 0; }
+footer {
+  margin-top: 64px; padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted); font-size: 14px;
+}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="/magicreader/">&larr; MagicReader</a></div>
+
+<h1>Support</h1>
+<p class="intro">Got a question or hit a snag? Here's how to reach us, plus answers to the most common questions.</p>
+
+<div class="contact-card">
+<h2>Contact</h2>
+<p>Email <a href="mailto:support@magicreader.app">support@magicreader.app</a> &mdash; we read every message. Replies typically arrive within 2 business days.</p>
+</div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How do I import an article?</h3>
+<p>Open the article in Safari (or Mail, Messages, any app that supports the share sheet). Tap the share button, then tap MagicReader. The article will appear in your library within a few seconds.</p>
+
+<h3>Why are some voices listed as "Premium" or "Enhanced"?</h3>
+<p>Those are higher-quality Apple voices that ship as separate downloads. To install them, open <strong>Settings &rarr; Accessibility &rarr; Spoken Content &rarr; Voices</strong> on your iPhone, then download any voice marked Premium or Enhanced. They will appear at the top of MagicReader's voice list automatically.</p>
+
+<h3>What is the Kokoro engine?</h3>
+<p>Kokoro is a neural text-to-speech model that runs entirely on your iPhone. It produces more natural narration than the default Apple voices, with a small tradeoff in startup latency because audio is generated locally per chunk. Switch between Apple and Kokoro from the Voices tab.</p>
+
+<h3>Does MagicReader work offline?</h3>
+<p>Yes &mdash; everything except the initial article fetch. Once an article is imported, narration, reading, scanning, and insights all work without a network connection.</p>
+
+<h3>Is my data sent anywhere?</h3>
+<p>No. MagicReader has no servers and no accounts. The only time the app touches the network is when you share a web link to it &mdash; that single page is fetched once over HTTPS, then everything stays on device. See the <a href="/magicreader/privacy/">privacy policy</a> for full details.</p>
+
+<h3>How do I restore my subscription on a new device?</h3>
+<p>Sign in to the same Apple ID, install MagicReader, then open <strong>Settings &rarr; Restore Purchases</strong> inside the app. Your active subscription or Founders Lifetime entitlement will be restored automatically.</p>
+
+<h3>The narration sounds robotic. Can I improve it?</h3>
+<p>Two things help: install a Premium Apple voice (see above), or switch the engine to Kokoro from the Voices tab. Kokoro voices sound more natural for long-form reading.</p>
+
+<h3>How do I cancel a subscription?</h3>
+<p>Subscriptions are managed by Apple. Open <strong>Settings &rarr; [your name] &rarr; Subscriptions</strong> on your iPhone, find MagicReader+, and tap Cancel.</p>
+
+<h3>I want a refund. How?</h3>
+<p>All purchases go through Apple. Refund requests are handled at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. We don't see your payment information and can't process refunds directly.</p>
+
+<h2>Reporting bugs</h2>
+<p>If something looks broken, email <a href="mailto:support@magicreader.app">support@magicreader.app</a> with:</p>
+<ul>
+<li>Your iPhone model and iOS version (<strong>Settings &rarr; General &rarr; About</strong>).</li>
+<li>The MagicReader version (<strong>Settings &rarr; About</strong> inside the app).</li>
+<li>A short description of what you did and what happened.</li>
+<li>A screenshot or screen recording if you have one.</li>
+</ul>
+
+<footer>
+&copy; 2026 MagicReader. <a href="/magicreader/">Home</a> &middot; <a href="/magicreader/privacy/">Privacy</a>
+</footer>
+</main>
+</body>
+</html>
