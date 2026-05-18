@@ -1,4 +1,4 @@
-# Activating GitHub Pages for MagicReader
+# Activating GitHub Pages for Verso
 
 The HTML site under `docs/` is ready to serve. To actually publish it:
 
@@ -14,7 +14,7 @@ gh repo create magicreader --public --source=. --remote=origin
 #   (Pages still works on private repos under Pro/Team plans)
 ```
 
-The repo name `magicreader` (lowercase) matches the URLs already baked into `docs/index.html`, `docs/privacy/index.html`, `docs/support/index.html`, and `URLS.md`. If you pick a different name, update those four files (search/replace `/magicreader/` &rarr; `/<your-name>/`).
+The repo name `magicreader` (lowercase) matches the URLs already baked into `docs/index.html`, `docs/privacy/index.html`, `docs/support/index.html`, and `URLS.md`. If you pick a different name, update those four files (search/replace `/verso/` &rarr; `/<your-name>/`).
 
 ### 2. Push
 
@@ -28,14 +28,14 @@ The first push is large (~1.5 GB, mostly the Kokoro folder). Allow ~10 min depen
 
 ```bash
 # CLI path:
-gh api -X POST /repos/ajeenkya/magicreader/pages \
+gh api -X POST /repos/ajeenkya/verso/pages \
   -f source[branch]=main \
   -f source[path]=/docs
 ```
 
 Or via the web UI:
 
-1. Open `https://github.com/ajeenkya/magicreader/settings/pages`
+1. Open `https://github.com/ajeenkya/verso/settings/pages`
 2. Source: **Deploy from a branch**
 3. Branch: **main** &mdash; Folder: **/docs**
 4. Save
@@ -45,9 +45,9 @@ Build takes 1&ndash;2 minutes. Pages reports the live URL once it's done.
 ### 4. Verify the URLs resolve
 
 ```bash
-curl -I https://ajeenkya.github.io/magicreader/
-curl -I https://ajeenkya.github.io/magicreader/privacy/
-curl -I https://ajeenkya.github.io/magicreader/support/
+curl -I https://ajeenkya.github.io/verso/
+curl -I https://ajeenkya.github.io/verso/privacy/
+curl -I https://ajeenkya.github.io/verso/support/
 ```
 
 All three should return `HTTP/2 200`. Test in a browser too &mdash; mobile and desktop &mdash; before pasting into App Store Connect.
